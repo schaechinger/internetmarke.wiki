@@ -1,5 +1,8 @@
 * [[Home|Home]]
 * [[Getting Started|Getting Started]]
+* [[Services|Services]]
+  * [[1C4A|Services#1c4a]]
+  * [[Prod WS|Services#prod-ws]]
 * [[How it Works|How it Works]]
 * [[How to Use|How to Use]]
 * [[Basic Examples|Examples]]
